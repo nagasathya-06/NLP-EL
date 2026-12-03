@@ -1,0 +1,87 @@
+{
+  "total_chars": 381876011,
+  "distinct_chars": 3113,
+  "telugu_chars": 309576689,
+  "telugu_pct": 81.07,
+  "latin_chars": 1771211,
+  "latin_pct": 0.46,
+  "digit_chars": 8232272,
+  "digit_pct": 2.16,
+  "top_groups": [
+    {
+      "group": "TELUGU (Lo)",
+      "count": 174928035,
+      "pct": 45.81
+    },
+    {
+      "group": "TELUGU (Mn)",
+      "count": 98888025,
+      "pct": 25.9
+    },
+    {
+      "group": "space/newline",
+      "count": 50158427,
+      "pct": 13.13
+    },
+    {
+      "group": "TELUGU (Mc)",
+      "count": 35758380,
+      "pct": 9.36
+    },
+    {
+      "group": "category Po",
+      "count": 10310510,
+      "pct": 2.7
+    },
+    {
+      "group": "DIGIT (Nd)",
+      "count": 8229719,
+      "pct": 2.16
+    },
+    {
+      "group": "LATIN (Ll)",
+      "count": 1298517,
+      "pct": 0.34
+    },
+    {
+      "group": "category Pe",
+      "count": 608941,
+      "pct": 0.16
+    },
+    {
+      "group": "category Ps",
+      "count": 589897,
+      "pct": 0.15
+    },
+    {
+      "group": "LATIN (Lu)",
+      "count": 479316,
+      "pct": 0.13
+    },
+    {
+      "group": "category Pd",
+      "count": 469616,
+      "pct": 0.12
+    },
+    {
+      "group": "category Sm",
+      "count": 22837,
+      "pct": 0.01
+    },
+    {
+      "group": "category Pf",
+      "count": 19931,
+      "pct": 0.01
+    },
+    {
+      "group": "category Pi",
+      "count": 18469,
+      "pct": 0.0
+    },
+    {
+      "group": "category Pc",
+      "count": 12456,
+      "pct": 0.0
+    }
+  ]
+}

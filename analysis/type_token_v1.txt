@@ -1,0 +1,19 @@
+Tokens (corpus size): 48747457
+Types:                2313510
+Type/token ratio:     0.0475
+Hapax types (freq 1): 1489857 = 64.4% of types, 3.06% of tokens
+
+Coverage: how many types are needed
+   10% of tokens <- 13 types (0.0006% of all types)
+   25% of tokens <- 103 types (0.0045% of all types)
+   50% of tokens <- 845 types (0.0365% of all types)
+   75% of tokens <- 10479 types (0.4529% of all types)
+   90% of tokens <- 100766 types (4.3555% of all types)
+   95% of tokens <- 410000 types (17.7220% of all types)
+   99% of tokens <- 1826036 types (78.9292% of all types)
+
+By kind:                types      tokens
+  telugu only         1962634    45149990  (92.6% of tokens)
+  latin only           123137      632662  (1.3% of tokens)
+  digits only          115591     2441339  (5.0% of tokens)
+  mixed / other        112148      523466  (1.1% of tokens)

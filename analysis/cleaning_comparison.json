@@ -1,0 +1,50 @@
+{
+  "v1": {
+    "bytes": 1006010879,
+    "cr_count": 0,
+    "has_bom": false,
+    "valid_utf8": true,
+    "lines": 3606338,
+    "chars": 385235102,
+    "telugu_chars": 309214432,
+    "latin_chars": 3550781,
+    "telugu_pct": 80.27,
+    "latin_pct": 0.92,
+    "noise_counts": {
+      "magic_words": 137,
+      "zwnj": 909814,
+      "nbsp": 116967,
+      "zwsp_bom": 6218,
+      "wiki_heading": 185,
+      "table_attr": 1716,
+      "cite_note": 10,
+      "section_tag": 336,
+      "pipe": 17907,
+      "sq_brackets": 23964
+    }
+  },
+  "v2": {
+    "bytes": 1001370625,
+    "cr_count": 0,
+    "has_bom": false,
+    "valid_utf8": true,
+    "lines": 3545505,
+    "chars": 381876011,
+    "telugu_chars": 309576689,
+    "latin_chars": 1771211,
+    "telugu_pct": 81.07,
+    "latin_pct": 0.46,
+    "noise_counts": {
+      "magic_words": 0,
+      "zwnj": 0,
+      "nbsp": 0,
+      "zwsp_bom": 0,
+      "wiki_heading": 0,
+      "table_attr": 0,
+      "cite_note": 0,
+      "section_tag": 0,
+      "pipe": 7147,
+      "sq_brackets": 28307
+    }
+  }
+}

@@ -1,0 +1,26 @@
+3 top-level templates
+
+--- 130 Telugu chars ---
+{{Infobox person
+| name               = మధుబాబు
+| residence          = 
+| other_names        = మధుబాబు
+| image              = madhubabu.png
+| caption            = 
+| birth_name         = వల్లూరు మధుసూదన రావు
+| birth_date         = {{birth date and age|1948|07|06}} {{ఆధారం}}
+| birth_place        = {{flagicon|India}}- [[హనుమాన్‌ జంక్షన్]], [[కృష్ణా జిల్లా]], [[ఆంధ్రప్రదేశ్]]
+| occupation         = [[ఉపాధ్యాయుడు]]<br />[[రచయిత]]
+| religion           = హిందూ
+| spouse             = ఆదిలక్ష్మి
+| children           = ఉదయ్
+| father             = సూర్యనారాయణ రావు
+| mother             = భారతి
+}}
+
+--- 35 Telugu chars ---
+{{Cite book|title=ఈనాడు ఆదివారం|last=టి. డి.|first=ప్రసాద్|publisher=ఈనాడు|year=2008|isbn=|location=విజయవాడ|pages=20, 21}}
+
+--- 0 Telugu chars ---
+{{static row numbers}}
+

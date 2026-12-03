@@ -1,0 +1,20 @@
+# Large raw, intermediate, and full corpus files (> GitHub 100 MB limit or regenerable)
+raw/*.bz2
+raw/*.xml
+clean/tewiki_clean.txt
+clean/tewiki_clean_v2.txt
+clean/sample_clean.txt
+sentences/tewiki_sentences.txt
+analysis/word_freq_v1.tsv
+analysis/word_freq_v2.tsv
+analysis/sample_raw.txt
+analysis/article_stats.tsv
+analysis/article_stats_v2.tsv
+
+# Python caches & OS artifacts
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+.streamlit/secrets.toml

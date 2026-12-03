@@ -1,0 +1,32 @@
+Tokens (corpus size): 48430782
+Types:                2212139
+Type/token ratio:     0.0457
+Hapax types (freq 1): 1421810 = 64.3% of types, 2.94% of tokens
+
+Coverage: how many types are needed (all tokens)
+   10% of tokens <- 13 types (0.0006% of all types)
+   25% of tokens <- 101 types (0.0046% of all types)
+   50% of tokens <- 820 types (0.0371% of all types)
+   75% of tokens <- 9882 types (0.4467% of all types)
+   90% of tokens <- 90538 types (4.0928% of all types)
+   95% of tokens <- 369700 types (16.7123% of all types)
+   99% of tokens <- 1727832 types (78.1068% of all types)
+
+By kind:                types      tokens
+  telugu only         1906895    45191056  (93.3% of tokens)
+  latin only            81995      312474  (0.6% of tokens)
+  digits only          109346     2409440  (5.0% of tokens)
+  mixed / other        113903      517812  (1.1% of tokens)
+
+--- Telugu-only lexical subset ---
+Telugu tokens:        45191056
+Telugu types:         1906895
+Telugu TTR:           0.0422
+Telugu hapax types:   1195638 = 62.7% of Telugu types
+   10% of Telugu tokens <- 12 types (0.0006% of Telugu types)
+   25% of Telugu tokens <- 95 types (0.0050% of Telugu types)
+   50% of Telugu tokens <- 724 types (0.0380% of Telugu types)
+   75% of Telugu tokens <- 8842 types (0.4637% of Telugu types)
+   90% of Telugu tokens <- 76542 types (4.0140% of Telugu types)
+   95% of Telugu tokens <- 294753 types (15.4572% of Telugu types)
+   99% of Telugu tokens <- 1454985 types (76.3013% of Telugu types)
